@@ -1,0 +1,10 @@
+pytest
+allure-pytest
+requests
+ragas
+openai
+pyyaml
+opencv-python
+locust
+numpy
+pandas
